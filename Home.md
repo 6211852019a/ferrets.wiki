@@ -1,0 +1,6 @@
+Welcome to the ferrets wiki!
+  I am a student who is going to set up a website to share the joy of ferret lovers. It will contain fictions and artworks about ferrets. 
+  Pet ferrets are domesticated carnivorous mammals, generally smaller than cats, related to weasels, with long, flexible bodies. They are considered quiet, trainable, and affectionate. With their playful nature, they are suitable for being emotional support animals, for they can reduce stress, and anxiety, providing comfort. Some of them are even used in schools. With the companionship ferrets offer, they can help their owners fight against depression. It is believed that emotional support ferrets are beneficial to the development of self-esteem and well-being, and even provide a sense of responsibility.
+It doesn't matter if you haven't got a ferret! Submit your own work to me so that I will put it on my website. I am going to work on a fiction with the main character is Ling the ferret. You can write your own stories about her.
+  As planned, the website will contain other information, including my version of how to support the legalization of ferrets, and other things I think worth mentioning.
+  Feel free to email me for more information.
